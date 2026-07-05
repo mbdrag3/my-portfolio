@@ -183,6 +183,7 @@ function Resume() {
                     </div>
                     <div className='badges'>
                         <h2>Badges</h2>
+                        <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="8e0a2d2e-d942-419c-a303-0b696a6b289b" data-share-badge-host="https://www.credly.com"></div>
                         <div
                             data-iframe-width="150"
                             data-iframe-height="270"
