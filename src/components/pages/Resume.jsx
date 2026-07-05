@@ -183,13 +183,15 @@ function Resume() {
                     </div>
                     <div className='badges'>
                         <h2>Badges</h2>
-                        <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="8e0a2d2e-d942-419c-a303-0b696a6b289b" data-share-badge-host="https://www.credly.com"></div>
-                        <div
-                            data-iframe-width="150"
-                            data-iframe-height="270"
-                            data-share-badge-id="98881f72-1ee8-4c24-97cd-894b38498992"
-                            data-share-badge-host="https://www.credly.com"
-                        ></div>
+                        <div className='badge-list'>
+                            <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="8e0a2d2e-d942-419c-a303-0b696a6b289b" data-share-badge-host="https://www.credly.com"></div>
+                            <div
+                                data-iframe-width="150"
+                                data-iframe-height="270"
+                                data-share-badge-id="98881f72-1ee8-4c24-97cd-894b38498992"
+                                data-share-badge-host="https://www.credly.com"
+                            ></div>
+                        </div>
                     </div>
                 </div>
             </div>

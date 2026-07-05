@@ -169,6 +169,13 @@
     text-align: left;
 }
 
+.badge-list {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
 @media screen and (max-width: 768px) {
     .resume-right {
         max-width: unset;
