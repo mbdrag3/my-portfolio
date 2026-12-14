@@ -178,6 +178,9 @@ function Resume() {
                             <li>University of Miami Coding Bootcamp</li>
                             <li>NetSuite SuiteFoundation</li>
                             <li>AWS Certified Cloud Practitioner</li>
+                            <li>AWS Certified AI Practitioner</li>
+                            <li>AWS Certified Developer - Associate</li>
+                            <li>Kibo Academy - Developers Certification</li>
                         </ul>
                         
                     </div>
@@ -223,7 +226,7 @@ function Resume() {
             </div>
             <div className='resume-footer'>
                 <h1>Click the button here to dowload my resume</h1>
-                <a href="/Michael_Drag_Resume_2026-04-18.pdf" download>
+                <a href="/Michael_Drag_Resume_2026-12.pdf" download>
                     <button>Download Resume</button>
                 </a>
             </div>
