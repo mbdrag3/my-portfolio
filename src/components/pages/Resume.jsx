@@ -184,13 +184,39 @@ function Resume() {
                     <div className='badges'>
                         <h2>Badges</h2>
                         <div className='badge-list'>
-                            <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="8e0a2d2e-d942-419c-a303-0b696a6b289b" data-share-badge-host="https://www.credly.com"></div>
+
+                            {/* Existing Badge 1 */}
+                            <div
+                                data-iframe-width="150"
+                                data-iframe-height="270"
+                                data-share-badge-id="8e0a2d2e-d942-419c-a303-0b696a6b289b"
+                                data-share-badge-host="https://www.credly.com"
+                            ></div>
+
+                            {/* Existing Badge 2 */}
                             <div
                                 data-iframe-width="150"
                                 data-iframe-height="270"
                                 data-share-badge-id="98881f72-1ee8-4c24-97cd-894b38498992"
                                 data-share-badge-host="https://www.credly.com"
                             ></div>
+
+                            {/* New Badge 3 */}
+                            <div
+                                data-iframe-width="150"
+                                data-iframe-height="270"
+                                data-share-badge-id="7122ab0c-5629-4759-b2f7-5e21c1b546bf"
+                                data-share-badge-host="https://www.credly.com"
+                            ></div>
+
+                            {/* New Badge 4 */}
+                            <div
+                                data-iframe-width="150"
+                                data-iframe-height="270"
+                                data-share-badge-id="a467a2ab-9793-48e8-aee8-c08f168c2495"
+                                data-share-badge-host="https://www.credly.com"
+                            ></div>
+
                         </div>
                     </div>
                 </div>
